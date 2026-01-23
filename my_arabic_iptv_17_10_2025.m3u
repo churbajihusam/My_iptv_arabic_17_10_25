@@ -1,4 +1,8 @@
 #EXTM3U
+
+#EXTINF:-1 tvg-logo="https://profile-images.xing.com/images/1eb3ecd851bfe1bee9e3a04c4521e608-2/obada-kartouma.1024x1024.jpg" group-title="Spass", Obada TV
+https://raw.githubusercontent.com/churbajihusam/iptv/main/YTDown.com_YouTube_Hamood-habibi_Media_YBS8rJvxnKo_001_144p.mp4
+
 #EXTINF:-1 tvg-id="2M.ma@SD" tvg-logo="https://i.imgur.com/PJYTfHi.png" group-title="General",2M SD
 https://uvotv-aniview.global.ssl.fastly.net/hls/live/2119051/2mmaroc/playlist.m3u8
 #EXTINF:-1 tvg-id="2MMonde.ma@SD" tvg-logo="https://i.imgur.com/MvpntzA.png" group-title="General" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:134.0) Gecko/20100101 Firefox/134.0" referrer="https://2m.ma",2M Monde SD
